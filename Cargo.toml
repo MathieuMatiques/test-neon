@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/my-project"]
+resolver = "3"
